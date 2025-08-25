@@ -1,0 +1,27 @@
+{
+  "type": "commonjs",
+  "name": "footballweather",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/BillGibsonDev/Football-Weather-Server-2.0#readme",
+  "bugs": {
+    "url": "https://github.com/BillGibsonDev/Football-Weather-Server-2.0/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BillGibsonDev/Football-Weather-Server-2.0.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "cronjob": "^0.1.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  }
+}
